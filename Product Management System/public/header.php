@@ -6,4 +6,4 @@
 </head>
 <body class="bg-light">
 <div class="container mt-4">
-<h3 class="text-center mb-4"> PHP CRUD APPLICATION</h3>
+<h3 class="text-center py-3 bg-dark text-white">Product Management System</h3>
